@@ -1,0 +1,24 @@
+## .NET
+bin/
+obj/
+*.user
+*.suo
+*.vs/
+*.DotSettings
+
+## IDE
+.idea/
+.vscode/
+
+## Build
+publish/
+out/
+
+## Environment
+appsettings.*.json
+!appsettings.json
+.env
+
+## OS
+.DS_Store
+Thumbs.db
